@@ -5,7 +5,7 @@ on:
 
 jobs:
   security:
-    uses: cardel/devsecops-engine-/.github/workflows/reusable-devsecops.yml@f1317216adb0b9a1473ed7aaa8ff0cc323692d0d
+    uses: cardel-trabajos-de-grado/C45-devsecops-engine/.github/workflows/reusable-devsecops.yml@f1317216adb0b9a1473ed7aaa8ff0cc323692d0d
     with:
       target_image:    'webgoat/webgoat:latest'
       target_port:     '8080'

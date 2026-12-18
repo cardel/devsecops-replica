@@ -35,7 +35,7 @@ jobs:
 
   security:
     needs: build-image
-    uses: cardel/devsecops-engine-/.github/workflows/reusable-devsecops.yml@cc668ce9bf8c4eb319b8a69b71e6d43c74bd99d5
+    uses: cardel-trabajos-de-grado/C45-devsecops-engine/.github/workflows/reusable-devsecops.yml@cc668ce9bf8c4eb319b8a69b71e6d43c74bd99d5
     with:
       target_image:    ${{ needs.build-image.outputs.image }}
       target_port:     '3000'

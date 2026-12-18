@@ -24,7 +24,7 @@ jobs:
 
       - uses: actions/checkout@v4
         with:
-          repository: cardel/devsecops-engine-
+          repository: cardel-trabajos-de-grado/C45-devsecops-engine
           ref: 89e0fd64e3a6e2b072a9ca00454e044eda9db946
           path: engine
 
